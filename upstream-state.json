@@ -1,9 +1,9 @@
 {
   "eugr_repo": "https://github.com/eugr/spark-vllm-docker.git",
   "eugr_ref": "main",
-  "eugr_commit": "caec66cc4753b6fcdffdc6565c9f9dac8149b673",
+  "eugr_commit": "0238e50c3dceb3c2ce947e62b9f448e49acf533b",
   "sparkrun_repo": "spark-arena/sparkrun",
   "sparkrun_ref": "main",
   "sparkrun_commit": "593e3920ca2f74b8aa1cd59446ccbc4eeb307307",
-  "synced_at": "2026-11-25T02:21:47Z"
+  "synced_at": "2026-12-04T23:53:01Z"
 }
